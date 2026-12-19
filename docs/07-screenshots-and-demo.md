@@ -31,31 +31,39 @@ This screenshot should show the authentication interface available in the applic
 
 This screenshot should show the main dashboard and the financial information visible to a signed-in user.
 
-![Financial Dashboard](../screenshots/dashboard.png)
+<img width="1240" height="953" alt="Screenshot_19-12-2026_1979_localhost" src="https://github.com/user-attachments/assets/8da75860-01f4-4238-a770-25ee628302fc" />
+
 
 ### 3. Income Management
 
 Use this screenshot to demonstrate the actual income-management interface.
 
-![Income Management](../screenshots/income.png)
+<img width="1240" height="605" alt="Screenshot_19-12-2026_19730_localhost" src="https://github.com/user-attachments/assets/9fc437fe-d4d0-4fbd-aeb4-94bbbf1ed49a" />
+
 
 ### 4. Expense Management
 
 Use this screenshot to show the expense records or the available expense-management controls.
 
-![Expense Management](../screenshots/expenses.png)
+<img width="1240" height="605" alt="Screenshot_19-12-2026_19730_localhost" src="https://github.com/user-attachments/assets/e1a6ffd2-357f-421e-a71f-8557c1307544" />
+
 
 ### 5. Budget or Savings Goals
 
 If these modules are implemented, add a screenshot showing the relevant budget or savings-goal interface.
 
-![Budget or Savings Goals](../screenshots/budget-savings.png)
+<img width="1240" height="580" alt="Screenshot_19-12-2026_1984_localhost" src="https://github.com/user-attachments/assets/0ba3f0d5-aeea-4ae4-b81f-49591d68c452" />
+
 
 ### 6. Financial Reports
 
 If reports or charts are available, add a screenshot that shows the financial information presented by the application.
 
-![Financial Reports](../screenshots/reports.png)
+<img width="1240" height="1196" alt="Screenshot_19-12-2026_19823_localhost" src="https://github.com/user-attachments/assets/36122294-2f75-4547-9415-f1eba3a563c2" />
+
+
+<img width="1240" height="580" alt="Screenshot_19-12-2026_19812_localhost" src="https://github.com/user-attachments/assets/e01e4bf4-2d65-4569-92f6-c02717122b19" />
+
 
 ## 7.4 Demonstration Video
 
