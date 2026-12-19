@@ -24,7 +24,8 @@ Save the screenshots in that folder and use clear filenames. The examples below 
 
 This screenshot should show the authentication interface available in the application.
 
-![Login or Registration](../screenshots/login.png)
+<img width="1240" height="580" alt="Screenshot_19-12-2026_19832_localhost" src="https://github.com/user-attachments/assets/a6c88d9f-8678-4532-80c6-9f2e2d6219fe" />
+
 
 ### 2. Financial Dashboard
 
