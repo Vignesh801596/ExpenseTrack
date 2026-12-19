@@ -1,0 +1,78 @@
+# 7. Screenshots and Demonstration
+
+## 7.1 Purpose
+
+This section provides visual evidence of the ExpenseTrack application. Screenshots help reviewers understand the interface and see how the implemented features are presented.
+
+All images included in this section should be captured from the actual running application. Do not use mockups or screenshots of features that are not part of the submitted version.
+
+## 7.2 Screenshot Folder
+
+Create a folder named `screenshots` in the repository root:
+
+```text
+ExpenseTrack/
+├── docs/
+└── screenshots/
+```
+
+Save the screenshots in that folder and use clear filenames. The examples below assume the listed image names; update the paths if your filenames are different.
+
+## 7.3 Application Screenshots
+
+### 1. Login or Registration Screen
+
+This screenshot should show the authentication interface available in the application.
+
+![Login or Registration](../screenshots/login.png)
+
+### 2. Financial Dashboard
+
+This screenshot should show the main dashboard and the financial information visible to a signed-in user.
+
+![Financial Dashboard](../screenshots/dashboard.png)
+
+### 3. Income Management
+
+Use this screenshot to demonstrate the actual income-management interface.
+
+![Income Management](../screenshots/income.png)
+
+### 4. Expense Management
+
+Use this screenshot to show the expense records or the available expense-management controls.
+
+![Expense Management](../screenshots/expenses.png)
+
+### 5. Budget or Savings Goals
+
+If these modules are implemented, add a screenshot showing the relevant budget or savings-goal interface.
+
+![Budget or Savings Goals](../screenshots/budget-savings.png)
+
+### 6. Financial Reports
+
+If reports or charts are available, add a screenshot that shows the financial information presented by the application.
+
+![Financial Reports](../screenshots/reports.png)
+
+## 7.4 Demonstration Video
+
+A short demonstration can show the normal application flow, such as opening the application, signing in, navigating to implemented modules, and reviewing financial information.
+
+**Demonstration link:** ADD_YOUR_DEMONSTRATION_LINK
+
+If no demonstration video is available, remove this placeholder rather than leaving an invalid link.
+
+## 7.5 Screenshot Preparation Checklist
+
+- Capture screenshots from the current project build.
+- Use readable screen sizes and avoid cutting off important content.
+- Do not expose passwords, tokens, personal financial information, or database credentials.
+- Use filenames that describe the screen.
+- Confirm that every image path in this Markdown file matches a file in the repository.
+- Remove sections for screens that are not implemented.
+
+## 7.6 Conclusion
+
+The screenshots and optional demonstration provide a visual overview of the submitted ExpenseTrack application and help reviewers connect the written feature descriptions with the actual user interface.
