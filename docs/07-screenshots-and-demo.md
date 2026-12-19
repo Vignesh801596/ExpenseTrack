@@ -24,13 +24,13 @@ Save the screenshots in that folder and use clear filenames. The examples below 
 
 This screenshot should show the authentication interface available in the application.
 
-![Login or Registration](../screenshots/login.png)
+![Uploading Screenshot_19-12-2026_19832_localhost.jpeg…]()
+
 
 ### 2. Financial Dashboard
 
 This screenshot should show the main dashboard and the financial information visible to a signed-in user.
 
-![Financial Dashboard](../screenshots/dashboard.png)
 
 ### 3. Income Management
 
