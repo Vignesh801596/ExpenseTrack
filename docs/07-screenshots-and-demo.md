@@ -55,17 +55,16 @@ If these modules are implemented, add a screenshot showing the relevant budget o
 <img width="1240" height="580" alt="Screenshot_19-12-2026_1984_localhost" src="https://github.com/user-attachments/assets/0ba3f0d5-aeea-4ae4-b81f-49591d68c452" />
 
 
+
+<img width="1240" height="580" alt="Screenshot_19-12-2026_19812_localhost" src="https://github.com/user-attachments/assets/00be6dd2-c040-4168-9be2-6036d866a8ee" />
+
+
 ### 6. Financial Reports
 
 If reports or charts are available, add a screenshot that shows the financial information presented by the application.
 
 <img width="1240" height="1196" alt="Screenshot_19-12-2026_19823_localhost" src="https://github.com/user-attachments/assets/36122294-2f75-4547-9415-f1eba3a563c2" />
 
-
-<img width="1240" height="580" alt="Screenshot_19-12-2026_19812_localhost" src="https://github.com/user-attachments/assets/e01e4bf4-2d65-4569-92f6-c02717122b19" />
-
-
-## 7.4 Demonstration Video
 
 A short demonstration can show the normal application flow, such as opening the application, signing in, navigating to implemented modules, and reviewing financial information.
 
